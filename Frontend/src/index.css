@@ -1,0 +1,8 @@
+@import "./fonts/font.css";
+@import "tailwindcss";
+
+@theme {
+  --color-primary: oklch(51.1% 0.262 276.966);
+  --color-primary-border: oklch(67.3% 0.182 276.935);
+  --font-satoshi: "Satoshi", sans-serif;
+}
